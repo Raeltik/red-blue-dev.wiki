@@ -12,3 +12,5 @@ Thursday 27JUN19 - 0730 - 1600 - McGill Classroom #3<br>
 Friday 28JUN19 - 0800-1600 - McGill Classroom #6/#3<br><br>
 
 ** When two classrooms are listed, the changeover time is at 1300 **
+
+[Placeholder for A&D Timeline from draw.io]
