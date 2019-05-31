@@ -1,0 +1,1 @@
+This wiki page will hold the content for the various "mini-classes" that will be offered during the training if necessary.
