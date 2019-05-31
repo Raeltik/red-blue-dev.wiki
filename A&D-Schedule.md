@@ -13,4 +13,4 @@ Friday 28JUN19 - 0800-1600 - McGill Classroom #6/#3<br><br>
 
 ** When two classrooms are listed, the changeover time is at 1300 **
 
-[Placeholder for timeline]
+[Timeline](https://github.com/Raeltik/red-blue-dev/blob/master/Timeline.jpg)
