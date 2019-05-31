@@ -1,13 +1,13 @@
-A&D Development Days:
+A&D Development Days:<br><br>
 
-Friday 31MAR19: 0800-1600 - McGill Classroom #6/#5
-Thursday 13JUN19: 0800-1600 - McGill Classroom #5
-Friday 21JUN19: 0800-1600 - McGill Classroom #5
+Friday 31MAR19: 0800-1600 - McGill Classroom #6/#5<br>
+Thursday 13JUN19: 0800-1600 - McGill Classroom #5<br>
+Friday 21JUN19: 0800-1600 - McGill Classroom #5<br><br>
 
-A&D Execution:
+A&D Execution:<br><br>
 
-Tuesday 25JUN19 - 0745-1500 - McGill Classroom #7
+Tuesday 25JUN19 - 0745-1500 - McGill Classroom #7<br>
 * Testing
-Wednesday 26JUN19 - 0745-1600 - McGill Classroom #7
-Thursday 27JUN19 - 0730 - 1600 - McGill Classroom #3
+Wednesday 26JUN19 - 0745-1600 - McGill Classroom #7<br>
+Thursday 27JUN19 - 0730 - 1600 - McGill Classroom #3<br>
 Friday 28JUN19 - 0800-1300 - McGill Classroom #6
