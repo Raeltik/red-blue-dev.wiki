@@ -7,7 +7,6 @@ Friday 21JUN19: 0800-1600 - McGill Classroom #5<br><br>
 A&D Execution:<br><br>
 
 Tuesday 25JUN19 - 0745-1500 - McGill Classroom #7<br>
-* Testing
-Wednesday 26JUN19 - 0745-1600 - McGill Classroom #7<br>
+*Wednesday 26JUN19 - 0745-1600 - McGill Classroom #7<br>
 Thursday 27JUN19 - 0730 - 1600 - McGill Classroom #3<br>
 Friday 28JUN19 - 0800-1300 - McGill Classroom #6
