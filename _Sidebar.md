@@ -1,0 +1,2 @@
+Pivoting
+Scanning and Enumeration
