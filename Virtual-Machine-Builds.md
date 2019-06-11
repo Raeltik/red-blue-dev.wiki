@@ -10,11 +10,14 @@ Enclave: Services
 ***
 Enclave: User
 
-1. Metasploitable 2 - SO vulnerable
+1. Metasploitable 2
 2. Windows XP SP0 - Vulnerable to MS08_067
 3. CentOS 7 Standard Install - Not Vulnerable (DONE)
 4. Windows 7 - Not Vulnerable [IE9 box] (DONE)
 5. Debian 9 - Netcat Listener on port 5823
+6. Damn Vulnerable Linux (v1.4)
+7. Damn Vulnerable Linux (v1.5)
+8. Metasploitable 3
 
 ***
 Enclave: Red Team
